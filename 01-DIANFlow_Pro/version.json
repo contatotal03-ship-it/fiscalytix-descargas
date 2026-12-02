@@ -1,16 +1,14 @@
 {
-  "version": "4.2.7",
-  "version_anterior": "4.2.6",
-  "fecha": "2026-12-01",
+  "version": "4.2.8",
+  "version_anterior": "4.2.7",
+  "fecha": "2026-12-02",
   "cambios": [
-    "Correccion de campos de Nombres y Apellidos en DIAN Muisca, Procuraduria y RUES (separacion exacta Nombre1/Nombre2/Apellido1/Apellido2).",
-    "Exportacion SysCafe ordenada automaticamente: 1) Novedades/Pendientes/XML, 2) Personas Naturales (A-Z), 3) Personas Juridicas (A-Z).",
-    "Eliminacion de Policia Nacional del flujo automatico y saneamiento de cache/convenciones.",
-    "Dialogo de revision y relleno desde XML/Excel manteniendo todos los pendientes visibles antes de exportar.",
-    "Recompilacion completa de ANDREA CxP/CxC, Bitacora ControlFiscalPro, Auditoria SysCafe y Gestores IVA.",
-    "Activacion de verificacion automatica de actualizaciones al iniciar el programa."
+    "Sincronizacion completa de ANDREA (config_clientes y conector CxP/CxC) junto a todos los modulos de la suite.",
+    "Correccion de campos de Nombres y Apellidos en DIAN Muisca, Procuraduria y RUES.",
+    "Exportacion SysCafe ordenada automaticamente: Novedades primero, luego Naturales (A-Z) y Juridicas (A-Z).",
+    "Alerta automatica de actualizaciones al iniciar y verificacion de alta disponibilidad sin limite de tasa API."
   ],
   "github_repo": "contatotal03-ship-it/fiscalytix-descargas",
   "forzar_actualizacion": false,
-  "mensaje_actualizacion": "Nueva version 4.2.7 disponible con correccion de nombres DIAN/Procuraduria/RUES, orden en Excel SysCafe, modulos actualizados y alertas automaticas."
+  "mensaje_actualizacion": "Nueva version 4.2.8 disponible con la suite completa actualizada y sincronizada."
 }
