@@ -1,14 +1,14 @@
 {
-  "version": "4.2.9",
-  "version_anterior": "4.2.8",
+  "version": "4.2.10",
+  "version_anterior": "4.2.9",
   "fecha": "2026-12-02",
   "cambios": [
-    "Recompilacion completa en tiempo real de los 6 ejecutables de la suite (DIANFlow Pro, ANDREA, ControlFiscalPro, DianSyscafeApp, GestorIVA y GestorSaldosIVA_Pro).",
-    "Correccion critica en GestorIVA.exe (inclusion completa de PyQt6 para arranque correcto).",
-    "Sincronizacion automatica de ANDREA (config_clientes y conector CxP/CxC) y ordenamiento Novedades -> Naturales -> Juridicas.",
-    "Alerta automatica de actualizaciones al iniciar y verificacion de alta disponibilidad sin limite de tasa API."
+    "Gestor de Terceros / Exportador SysCafé: reconocimiento de NITs con guion -DV en Maestro, preservación de Ciudad_Código (5 dígitos), dirección, teléfono y correo al cargar o re-consultar, y unificación de botones de exportación Excel.",
+    "Corrección definitiva del error numpy al actualizar e iniciar módulos (limpieza de _internal antiguos en updater y registro explícito de numpy.libs).",
+    "Descargador DIAN: renovación automática de sesión y espera de token sin interrupción manual prematura, más nueva ventana moderna de Detección Inteligente.",
+    "Matriz de Saldos IVA: columna izquierda fija sincronizada vertical y horizontalmente."
   ],
   "github_repo": "contatotal03-ship-it/fiscalytix-descargas",
   "forzar_actualizacion": false,
-  "mensaje_actualizacion": "Nueva version 4.2.9 disponible con toda la suite recompilada y corregida."
+  "mensaje_actualizacion": "Nueva version 4.2.10 disponible con correcciones en Terceros/Maestro, numpy/updater, token DIAN y Matriz IVA."
 }
