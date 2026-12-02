@@ -1,14 +1,14 @@
 {
-  "version": "4.2.8",
-  "version_anterior": "4.2.7",
+  "version": "4.2.9",
+  "version_anterior": "4.2.8",
   "fecha": "2026-12-02",
   "cambios": [
-    "Sincronizacion completa de ANDREA (config_clientes y conector CxP/CxC) junto a todos los modulos de la suite.",
-    "Correccion de campos de Nombres y Apellidos en DIAN Muisca, Procuraduria y RUES.",
-    "Exportacion SysCafe ordenada automaticamente: Novedades primero, luego Naturales (A-Z) y Juridicas (A-Z).",
+    "Recompilacion completa en tiempo real de los 6 ejecutables de la suite (DIANFlow Pro, ANDREA, ControlFiscalPro, DianSyscafeApp, GestorIVA y GestorSaldosIVA_Pro).",
+    "Correccion critica en GestorIVA.exe (inclusion completa de PyQt6 para arranque correcto).",
+    "Sincronizacion automatica de ANDREA (config_clientes y conector CxP/CxC) y ordenamiento Novedades -> Naturales -> Juridicas.",
     "Alerta automatica de actualizaciones al iniciar y verificacion de alta disponibilidad sin limite de tasa API."
   ],
   "github_repo": "contatotal03-ship-it/fiscalytix-descargas",
   "forzar_actualizacion": false,
-  "mensaje_actualizacion": "Nueva version 4.2.8 disponible con la suite completa actualizada y sincronizada."
+  "mensaje_actualizacion": "Nueva version 4.2.9 disponible con toda la suite recompilada y corregida."
 }
