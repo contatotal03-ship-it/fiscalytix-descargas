@@ -1,14 +1,14 @@
 {
-  "version": "4.2.10",
-  "version_anterior": "4.2.9",
-  "fecha": "2026-12-02",
+  "version": "4.2.12",
+  "version_anterior": "4.2.11",
+  "fecha": "2026-12-16",
   "cambios": [
-    "Gestor de Terceros / Exportador SysCafé: reconocimiento de NITs con guion -DV en Maestro, preservación de Ciudad_Código (5 dígitos), dirección, teléfono y correo al cargar o re-consultar, y unificación de botones de exportación Excel.",
-    "Corrección definitiva del error numpy al actualizar e iniciar módulos (limpieza de _internal antiguos en updater y registro explícito de numpy.libs).",
-    "Descargador DIAN: renovación automática de sesión y espera de token sin interrupción manual prematura, más nueva ventana moderna de Detección Inteligente.",
-    "Matriz de Saldos IVA: columna izquierda fija sincronizada vertical y horizontalmente."
+    "Extractor DIAN y Orquestador Contable SysCafé: subtotal único por línea en facturas con impuestos múltiples (IVA + impoconsumo/tasas/contribuciones), exclusión de Documentos Soporte (DSE) en Ventas FV1/FV2, caché persistente de XML por prefijo y generación directa en .xls nativo.",
+    "Auditoría Fiscal SysCafé (Reporte Visual 360°): nuevas columnas MUNICIPIO (XML) (en todo excepto Ventas/Notas de Ventas) y RETENCIÓN (XML) repetidas en todas las líneas de cada factura, búsqueda por CUFE para descripciones, soporte de XML con extensiones grl:AccountingSupplierParty y respaldo desde Consolidado.",
+    "Consulta Masiva de Terceros y Bitácora de Extractos PRO: manejo seguro de reCAPTCHA en Procuraduría con recuperación de ChromeDriver y corrección de filtro global de cuentas en conciliación bancaria SysCafé.",
+    "Recompilación integral y sincronización de todos los ejecutables (.exe) de la suite Fiscalytix al día 2026-12-16."
   ],
   "github_repo": "contatotal03-ship-it/fiscalytix-descargas",
   "forzar_actualizacion": false,
-  "mensaje_actualizacion": "Nueva version 4.2.10 disponible con correcciones en Terceros/Maestro, numpy/updater, token DIAN y Matriz IVA."
+  "mensaje_actualizacion": "Nueva version 4.2.12 disponible con mejoras en Extractor DIAN, Orquestador SysCafe, Auditoria Fiscal (Municipio y Retenciones XML), Consulta de Terceros y Bitacora de Extractos."
 }
