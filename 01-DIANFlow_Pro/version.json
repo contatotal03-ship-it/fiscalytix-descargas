@@ -1,14 +1,13 @@
 {
-  "version": "4.2.12",
-  "version_anterior": "4.2.11",
-  "fecha": "2026-12-16",
+  "version": "4.2.18",
+  "version_anterior": "4.2.17",
+  "fecha": "2026-12-20",
   "cambios": [
-    "Extractor DIAN y Orquestador Contable SysCafé: subtotal único por línea en facturas con impuestos múltiples (IVA + impoconsumo/tasas/contribuciones), exclusión de Documentos Soporte (DSE) en Ventas FV1/FV2, caché persistente de XML por prefijo y generación directa en .xls nativo.",
-    "Auditoría Fiscal SysCafé (Reporte Visual 360°): nuevas columnas MUNICIPIO (XML) (en todo excepto Ventas/Notas de Ventas) y RETENCIÓN (XML) repetidas en todas las líneas de cada factura, búsqueda por CUFE para descripciones, soporte de XML con extensiones grl:AccountingSupplierParty y respaldo desde Consolidado.",
-    "Consulta Masiva de Terceros y Bitácora de Extractos PRO: manejo seguro de reCAPTCHA en Procuraduría con recuperación de ChromeDriver y corrección de filtro global de cuentas en conciliación bancaria SysCafé.",
-    "Recompilación integral y sincronización de todos los ejecutables (.exe) de la suite Fiscalytix al día 2026-12-16."
+    "Incluye Informe Balance Karla v1.1.2 actualizado: el botón 'Generar Informe DIAN Completo' genera siempre el libro unificado de 20 hojas (tanto con 1 solo mes como con varios meses), con bloque de Resumen Acumulado consolidado en Estado Resultados Mensual DIAN, Resumen Consolidado por Trabajador, extracción exacta de los 18 conceptos oficiales del XML NominaIndividual (DNE), y tablas comparativas mes a mes + acumulado en las 5 hojas operativas (Horas Pico y Días, Medios y Formas de Pago, Ranking Ventas por Plato, Ventas por Prefijo y Día, Control Consecutivos y NC).",
+    "Corrección en auto_updater.py de Karla: fallback de descarga actualizado al nombre oficial Informe_Balance_Karla_vX.zip (antes apuntaba a Conciliador_DIAN_vX.zip).",
+    "Mantiene todas las correcciones de estabilidad crítica de v4.2.17 en Descargador Universal DIAN (sin cierres tcl86t.dll al descargar o vencer token) y verificación completa de sintaxis y casos borde (1 mes con DNE, 1 mes sin DNE y 12 meses reales con 0 errores)."
   ],
   "github_repo": "contatotal03-ship-it/fiscalytix-descargas",
   "forzar_actualizacion": false,
-  "mensaje_actualizacion": "Nueva version 4.2.12 disponible con mejoras en Extractor DIAN, Orquestador SysCafe, Auditoria Fiscal (Municipio y Retenciones XML), Consulta de Terceros y Bitacora de Extractos."
+  "mensaje_actualizacion": "Nueva version 4.2.18 disponible: incluye Informe Balance Karla v1.1.2 con informe DIAN unificado de 20 hojas (1 mes o varios), 18 conceptos XML de nomina, consolidados y comparativos operativos."
 }
